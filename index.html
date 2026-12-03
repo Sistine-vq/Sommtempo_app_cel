@@ -293,6 +293,92 @@
     height: 180px;
   }
 }
+    @media (max-width: 768px) {
+  header {
+    padding: 12px 14px;
+  }
+
+  .header-top {
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .brand h1 {
+    font-size: 1.15rem;
+  }
+
+  .brand p {
+    font-size: 0.78rem;
+  }
+
+  .user-badge {
+    width: 100%;
+    justify-content: space-between;
+    padding: 6px 12px;
+    font-size: 0.78rem;
+  }
+
+  nav {
+    gap: 6px;
+  }
+
+  .nav-btn {
+    padding: 6px 10px;
+    font-size: 0.78rem;
+    flex: 1 1 calc(50% - 6px);
+    text-align: center;
+  }
+
+  main {
+    margin: 14px auto;
+    padding: 0 12px 48px;
+  }
+
+  .portada-sommtempo,
+  .grid-accesos,
+  .grid-graficos {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .portada-sommtempo {
+    padding: 14px;
+  }
+
+  .portada-sommtempo h2 {
+    font-size: 1.25rem;
+  }
+
+  .portada-acciones button,
+  .tarjeta-acceso button {
+    width: 100%;
+    padding: 9px 14px;
+    border-radius: 8px;
+    border: none;
+    background: var(--vino);
+    color: var(--blanco);
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .portada-img {
+    height: 165px;
+  }
+
+  .grid-3 {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .card {
+    padding: 14px;
+    margin-bottom: 12px;
+  }
+
+  .kpi-num {
+    font-size: 1.45rem;
+  }
+}
   </style>
 </head>
 <body>
